@@ -22,7 +22,7 @@ Sou aprendiz de Analista de Engenharia de TI em **HyperAutomation na Localiza&Co
 
 ## Projeto ServiceNow em destaque
 
-### CMDB Health Checker — em desenvolvimento
+### CMDB Health Checker 
 
 Aplicação scoped construída em **Personal Developer Instance (PDI)**, com dados fictícios, para auditar a qualidade de uma CMDB e detectar:
 
