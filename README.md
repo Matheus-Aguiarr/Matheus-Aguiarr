@@ -1,4 +1,4 @@
-# Eaí, beleza? Matheus aqui! 
+# Eaí, beleza? Matheus aqui!
 
 ### Desenvolvedor ServiceNow Júnior | CSA & CAD
 
@@ -15,25 +15,19 @@ Sou aprendiz de Analista de Engenharia de TI em **HyperAutomation na Localiza&Co
 - **Business Rules, Script Includes, Client Scripts e UI Policies** em JavaScript
 - **ACLs, Update Sets, RITMs, Tasks e Notifications**
 
-
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-032D42?style=for-the-badge&logo=servicenow&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Flow Designer](https://img.shields.io/badge/Flow%20Designer-62D84E?style=for-the-badge&logo=servicenow&logoColor=white)
 
-## Projeto ServiceNow em destaque
+## Projetos em destaque
 
-### CMDB Health Checker 
+### [Catalog X-Ray for ServiceNow](https://github.com/Matheus-Aguiarr/catalog-xray-servicenow)
 
-Aplicação scoped construída em **Personal Developer Instance (PDI)**, com dados fictícios, para auditar a qualidade de uma CMDB e detectar:
+Extensão de Chrome gratuita e open source que mostra, direto na related list de variáveis de um Catalog Item, quantas **UI Policies** e **Client Scripts** afetam cada campo. Ao clicar, exibe condições e ações de forma legível, usando a sessão logada e a Table API da própria instância, sem servidor externo.
 
-- CIs sem dono (`owned_by` vazio)
-- CIs desatualizados há mais de 30 dias
-- Números de série duplicados
+### [CMDB Health Checker](https://github.com/Matheus-Aguiarr/cmdb-health-checker-sn)
 
-O projeto usa Script Includes com GlideRecord e GlideAggregate, tabela própria de auditoria com severidade, dados de teste gerados por um seeder e versionamento via Source Control do ServiceNow Studio.
-
-<!-- TODO: trocar pelo link do repositório -->
-[Ver o repositório](https://github.com/Matheus-Aguiarr/cmdb-health-checker-sn)
+Aplicação scoped em PDI, com dados fictícios, para detectar CIs sem dono, desatualizados ou com serial duplicado. Usa Script Includes, GlideRecord/GlideAggregate, tabela de auditoria com severidade e Flow diário com alertas apenas para falhas ou novos problemas de severidade alta.
 
 ## Certificações
 
@@ -56,4 +50,3 @@ Antes do ServiceNow, construí base em desenvolvimento web e backend, que hoje l
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheusaguiardealmeida/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:matheusaguiardealmeida@gmail.com)
-
